@@ -1,0 +1,16 @@
+.quienessomos{
+    text-align:center;
+    padding: 40px;
+}
+
+.quienessomos h1{
+    color:lightsalmon;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+}
+
+p{
+    color: lightgrey;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 30px;
+}

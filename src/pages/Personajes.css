@@ -1,0 +1,23 @@
+.personaje {
+    width: 250px;
+    text-align: center;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+
+.personaje img{
+    width: 250px;
+    height: auto;
+}
+
+
+
+
+.contenedor-personajes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+

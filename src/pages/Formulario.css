@@ -1,0 +1,43 @@
+.formulario h1 {
+    font-size: 40px;
+    color: lightgrey;
+    gap: 20px;
+    
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    gap:15px; 
+    
+}
+
+
+
+input{
+    padding: 15px;
+    width: 350px;
+    font-size: 15px;
+    border-radius: 10px;    
+    transition: 0.3ms ease;
+    cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+input:hover {
+    background: #333;
+    
+}
+button{
+    padding: 10px;
+    width: 150px;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.9ms;
+    font-size: 15px;
+}
+
+button:hover{
+    background: #333;
+}
